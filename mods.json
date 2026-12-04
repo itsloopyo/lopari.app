@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-11-22T23:38:42.392Z",
+  "updated_at": "2026-12-04T09:43:05.564Z",
   "mods": [
     {
       "id": "blue-prince",
@@ -8671,13 +8671,13 @@
       "distribution": {
         "type": "dev-release",
         "pinned": {
-          "version": "0.6.1-nightly.20261122.d439b0755",
-          "built_at": "2026-11-22T21:43:02Z",
+          "version": "0.6.2-nightly.20261203.74e767179",
+          "built_at": "2026-12-03T19:33:03Z",
           "zip_filename": "ProjectZomboidHeadTracking-dev-installer.zip",
           "download_url": "https://github.com/itsloopyo/project-zomboid-headtracking/releases/download/dev/ProjectZomboidHeadTracking-dev-installer.zip",
           "launcher_zip_filename": "ProjectZomboidHeadTracking-dev-launcher.zip",
           "launcher_download_url": "https://github.com/itsloopyo/project-zomboid-headtracking/releases/download/dev/ProjectZomboidHeadTracking-dev-launcher.zip",
-          "launcher_size_bytes": 4631586
+          "launcher_size_bytes": 4638157
         }
       },
       "game": {
