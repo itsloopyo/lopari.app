@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-04T11:07:37.858Z",
+  "updated_at": "2026-12-11T17:50:03.574Z",
   "mods": [
     {
       "id": "blue-prince",
@@ -6132,16 +6132,26 @@
       ],
       "release": {
         "pinned": {
-          "version": "0.2.2",
-          "tag_name": "v0.2.2",
-          "name": "Wreckfest 2 Head Tracking v0.2.2",
-          "html_url": "https://github.com/itsloopyo/wreckfest-2-headtracking/releases/tag/v0.2.2",
-          "published_at": "2026-10-22T21:33:53Z",
-          "zip_filename": "Wreckfest2HeadTracking-v0.2.2-installer.zip",
-          "download_url": "https://github.com/itsloopyo/wreckfest-2-headtracking/releases/download/v0.2.2/Wreckfest2HeadTracking-v0.2.2-installer.zip",
-          "size_bytes": 3413289
+          "version": "0.2.3",
+          "tag_name": "v0.2.3",
+          "name": "Wreckfest 2 Head Tracking v0.2.3",
+          "html_url": "https://github.com/itsloopyo/wreckfest-2-headtracking/releases/tag/v0.2.3",
+          "published_at": "2026-12-11T17:48:57Z",
+          "zip_filename": "Wreckfest2HeadTracking-v0.2.3-installer.zip",
+          "download_url": "https://github.com/itsloopyo/wreckfest-2-headtracking/releases/download/v0.2.3/Wreckfest2HeadTracking-v0.2.3-installer.zip",
+          "size_bytes": 3415121
         },
         "versions": [
+          {
+            "tag_name": "v0.2.3",
+            "version": "0.2.3",
+            "name": "Wreckfest 2 Head Tracking v0.2.3",
+            "html_url": "https://github.com/itsloopyo/wreckfest-2-headtracking/releases/tag/v0.2.3",
+            "published_at": "2026-12-11T17:48:57Z",
+            "zip_filename": "Wreckfest2HeadTracking-v0.2.3-installer.zip",
+            "download_url": "https://github.com/itsloopyo/wreckfest-2-headtracking/releases/download/v0.2.3/Wreckfest2HeadTracking-v0.2.3-installer.zip",
+            "size_bytes": 3415121
+          },
           {
             "tag_name": "v0.2.2",
             "version": "0.2.2",
