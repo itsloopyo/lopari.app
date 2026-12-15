@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-14T18:45:24.458Z",
+  "updated_at": "2026-12-15T13:55:37.994Z",
   "mods": [
     {
       "id": "blue-prince",
@@ -4370,16 +4370,26 @@
       ],
       "release": {
         "pinned": {
-          "version": "1.2.1",
-          "tag_name": "v1.2.1",
-          "name": "Assetto Corsa EVO Head Tracking v1.2.1",
-          "html_url": "https://github.com/itsloopyo/assetto-corsa-evo-headtracking/releases/tag/v1.2.1",
-          "published_at": "2026-09-29T21:54:00Z",
-          "zip_filename": "AssettoCorsaEvoHeadTracking-v1.2.1-installer.zip",
-          "download_url": "https://github.com/itsloopyo/assetto-corsa-evo-headtracking/releases/download/v1.2.1/AssettoCorsaEvoHeadTracking-v1.2.1-installer.zip",
-          "size_bytes": 3340436
+          "version": "1.2.2",
+          "tag_name": "v1.2.2",
+          "name": "Assetto Corsa EVO Head Tracking v1.2.2",
+          "html_url": "https://github.com/itsloopyo/assetto-corsa-evo-headtracking/releases/tag/v1.2.2",
+          "published_at": "2026-12-15T13:54:47Z",
+          "zip_filename": "AssettoCorsaEvoHeadTracking-v1.2.2-installer.zip",
+          "download_url": "https://github.com/itsloopyo/assetto-corsa-evo-headtracking/releases/download/v1.2.2/AssettoCorsaEvoHeadTracking-v1.2.2-installer.zip",
+          "size_bytes": 3358106
         },
         "versions": [
+          {
+            "tag_name": "v1.2.2",
+            "version": "1.2.2",
+            "name": "Assetto Corsa EVO Head Tracking v1.2.2",
+            "html_url": "https://github.com/itsloopyo/assetto-corsa-evo-headtracking/releases/tag/v1.2.2",
+            "published_at": "2026-12-15T13:54:47Z",
+            "zip_filename": "AssettoCorsaEvoHeadTracking-v1.2.2-installer.zip",
+            "download_url": "https://github.com/itsloopyo/assetto-corsa-evo-headtracking/releases/download/v1.2.2/AssettoCorsaEvoHeadTracking-v1.2.2-installer.zip",
+            "size_bytes": 3358106
+          },
           {
             "tag_name": "v1.2.1",
             "version": "1.2.1",
