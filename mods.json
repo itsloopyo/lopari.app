@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-17T08:53:32.478Z",
+  "updated_at": "2026-12-17T21:16:04.638Z",
   "mods": [
     {
       "id": "blue-prince",
@@ -12645,14 +12645,14 @@
     }
   ],
   "launcher": {
-    "version": "1.1.0",
-    "html_url": "https://github.com/itsloopyo/lopari-releases/releases/tag/v1.1.0",
-    "published_at": "2026-10-27T22:25:58Z",
+    "version": "1.1.1",
+    "html_url": "https://github.com/itsloopyo/lopari-releases/releases/tag/v1.1.1",
+    "published_at": "2026-12-17T17:29:29Z",
     "setup_exe": {
-      "name": "Lopari_1.1.0_x64-setup.exe",
-      "download_url": "https://github.com/itsloopyo/lopari-releases/releases/download/v1.1.0/Lopari_1.1.0_x64-setup.exe",
-      "size_bytes": 3768312,
-      "sha256": "51bbd0a69f5b2c0474f2ba82f60ae0f985c9f8160439fea620d3d6a18ece827b"
+      "name": "Lopari_1.1.1_x64-setup.exe",
+      "download_url": "https://github.com/itsloopyo/lopari-releases/releases/download/v1.1.1/Lopari_1.1.1_x64-setup.exe",
+      "size_bytes": 3724562,
+      "sha256": "ea2875693d78eb4c050f133d86852d31265306b719c5d73fabf63b77c1554b47"
     },
     "msi": null
   }
