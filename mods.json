@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-17T21:16:04.638Z",
+  "updated_at": "2026-12-20T16:59:55.089Z",
   "mods": [
     {
       "id": "blue-prince",
@@ -6669,16 +6669,26 @@
       ],
       "release": {
         "pinned": {
-          "version": "0.3.4",
-          "tag_name": "v0.3.4",
-          "name": "SnowRunner Head Tracking v0.3.4",
-          "html_url": "https://github.com/itsloopyo/snowrunner-headtracking/releases/tag/v0.3.4",
-          "published_at": "2026-11-08T22:04:59Z",
-          "zip_filename": "SnowRunnerHeadTracking-v0.3.4-installer.zip",
-          "download_url": "https://github.com/itsloopyo/snowrunner-headtracking/releases/download/v0.3.4/SnowRunnerHeadTracking-v0.3.4-installer.zip",
-          "size_bytes": 3387506
+          "version": "0.3.5",
+          "tag_name": "v0.3.5",
+          "name": "SnowRunner Head Tracking v0.3.5",
+          "html_url": "https://github.com/itsloopyo/snowrunner-headtracking/releases/tag/v0.3.5",
+          "published_at": "2026-12-20T16:57:41Z",
+          "zip_filename": "SnowRunnerHeadTracking-v0.3.5-installer.zip",
+          "download_url": "https://github.com/itsloopyo/snowrunner-headtracking/releases/download/v0.3.5/SnowRunnerHeadTracking-v0.3.5-installer.zip",
+          "size_bytes": 3368566
         },
         "versions": [
+          {
+            "tag_name": "v0.3.5",
+            "version": "0.3.5",
+            "name": "SnowRunner Head Tracking v0.3.5",
+            "html_url": "https://github.com/itsloopyo/snowrunner-headtracking/releases/tag/v0.3.5",
+            "published_at": "2026-12-20T16:57:41Z",
+            "zip_filename": "SnowRunnerHeadTracking-v0.3.5-installer.zip",
+            "download_url": "https://github.com/itsloopyo/snowrunner-headtracking/releases/download/v0.3.5/SnowRunnerHeadTracking-v0.3.5-installer.zip",
+            "size_bytes": 3368566
+          },
           {
             "tag_name": "v0.3.4",
             "version": "0.3.4",
