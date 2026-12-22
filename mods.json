@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-21T00:29:29.791Z",
+  "updated_at": "2026-12-22T19:09:07.847Z",
   "mods": [
     {
       "id": "blue-prince",
@@ -8730,19 +8730,32 @@
       },
       "release": {
         "pinned": {
-          "version": "0.6.6",
-          "tag_name": "v0.6.6",
-          "name": "Head Tracking for Project Zomboid v0.6.6",
-          "html_url": "https://github.com/itsloopyo/project-zomboid-headtracking/releases/tag/v0.6.6",
-          "published_at": "2026-12-17T08:52:43Z",
-          "zip_filename": "ProjectZomboidHeadTracking-v0.6.6-installer.zip",
-          "download_url": "https://github.com/itsloopyo/project-zomboid-headtracking/releases/download/v0.6.6/ProjectZomboidHeadTracking-v0.6.6-installer.zip",
-          "size_bytes": 482269265,
-          "launcher_zip_filename": "ProjectZomboidHeadTracking-v0.6.6-launcher.zip",
-          "launcher_download_url": "https://github.com/itsloopyo/project-zomboid-headtracking/releases/download/v0.6.6/ProjectZomboidHeadTracking-v0.6.6-launcher.zip",
-          "launcher_size_bytes": 4651392
+          "version": "0.7.0",
+          "tag_name": "v0.7.0",
+          "name": "Head Tracking for Project Zomboid v0.7.0",
+          "html_url": "https://github.com/itsloopyo/project-zomboid-headtracking/releases/tag/v0.7.0",
+          "published_at": "2026-12-22T19:07:47Z",
+          "zip_filename": "ProjectZomboidHeadTracking-v0.7.0-installer.zip",
+          "download_url": "https://github.com/itsloopyo/project-zomboid-headtracking/releases/download/v0.7.0/ProjectZomboidHeadTracking-v0.7.0-installer.zip",
+          "size_bytes": 482323716,
+          "launcher_zip_filename": "ProjectZomboidHeadTracking-v0.7.0-launcher.zip",
+          "launcher_download_url": "https://github.com/itsloopyo/project-zomboid-headtracking/releases/download/v0.7.0/ProjectZomboidHeadTracking-v0.7.0-launcher.zip",
+          "launcher_size_bytes": 4705843
         },
         "versions": [
+          {
+            "tag_name": "v0.7.0",
+            "version": "0.7.0",
+            "name": "Head Tracking for Project Zomboid v0.7.0",
+            "html_url": "https://github.com/itsloopyo/project-zomboid-headtracking/releases/tag/v0.7.0",
+            "published_at": "2026-12-22T19:07:47Z",
+            "zip_filename": "ProjectZomboidHeadTracking-v0.7.0-installer.zip",
+            "download_url": "https://github.com/itsloopyo/project-zomboid-headtracking/releases/download/v0.7.0/ProjectZomboidHeadTracking-v0.7.0-installer.zip",
+            "size_bytes": 482323716,
+            "launcher_zip_filename": "ProjectZomboidHeadTracking-v0.7.0-launcher.zip",
+            "launcher_download_url": "https://github.com/itsloopyo/project-zomboid-headtracking/releases/download/v0.7.0/ProjectZomboidHeadTracking-v0.7.0-launcher.zip",
+            "launcher_size_bytes": 4705843
+          },
           {
             "tag_name": "v0.6.6",
             "version": "0.6.6",
